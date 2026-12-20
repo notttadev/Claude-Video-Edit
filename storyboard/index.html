@@ -4,97 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dangote shares to Leones storyboard</title>
-<meta name="claude:search" content="A scene-by-scene visual storyboard for editing a vertical tutorial video about selling Dangote shares, sending USDT to Binance and selling it peer-to-peer for Leones on Orange Money. Each scene shows a mock frame with captions, pop-ups and phone screens, plus what is said and which raw clip it comes from. Cream and pink motion-graphics style, like an edit plan or shot list.">
+<meta name="claude:search" content="A playable scene-by-scene storyboard for a vertical TikTok tutorial about selling Dangote shares, sending USDT to Binance and selling it peer-to-peer for Leones on Orange Money. Each scene plays the real cut footage with mock labels, cards and phone screens, and there is a play-all button. Cream and pink motion-graphics style, like an edit plan or animatic.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&family=Libre+Caslon+Text:ital@0;1&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f5f0e8,#1b1416);--paper:light-dark(#fffaf3,#251c1f);--ink:light-dark(#1d1a1a,#f6eee8);--mute:light-dark(#6b625e,#b9aca6);--pink:#e5187f;--line:light-dark(#e6ddd0,#3a2d31);--cream:#f4efe6}
+:root{color-scheme:light dark;--bg:light-dark(#f5f0e8,#1b1416);--paper:light-dark(#fffaf3,#251c1f);--ink:light-dark(#1d1a1a,#f6eee8);--mute:light-dark(#6b625e,#b9aca6);--pink:#e5187f;--cream:#f4efe6}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(24px,4vw,52px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font:800 clamp(32px,5vw,52px)/1.05 Poppins,sans-serif;margin:0 0 14px;letter-spacing:-.01em}
-h2{font:700 26px/1.15 Poppins,sans-serif;margin:0 0 12px}
-.lede{font-size:17px;max-width:68ch;margin:0 0 22px}
-.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
-.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 18px}
-.flow b{background:var(--paper);border:2px solid var(--pink);border-radius:999px;padding:6px 14px;font:700 14px Poppins,sans-serif}
-.flow i{color:var(--pink);font-style:normal;font-weight:800}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+h1{font:800 clamp(32px,5vw,50px)/1.05 Poppins,sans-serif;margin:0 0 14px}
+h2{font:700 24px/1.15 Poppins,sans-serif;margin:0 0 12px}
+.lede{font-size:17px;max-width:66ch;margin:0 0 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:0 0 18px;padding:0;list-style:none}
 .facts li{background:var(--paper);border-radius:14px;padding:12px 14px}
 .facts small{display:block;color:var(--mute);font-size:13px}
 .facts strong{font:700 18px Poppins,sans-serif}
-.herofr{display:flex;gap:14px;justify-content:center}
-.herofr .fr{width:min(46%,230px)}
-/* frame mock */
-.fr{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--cream);box-shadow:0 10px 30px rgba(60,20,30,.18);container-type:inline-size;color:#1d1a1a}
-.fr>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+button{font:700 16px Poppins,sans-serif;border:0;border-radius:999px;min-height:48px;padding:0 22px;cursor:pointer;background:var(--pink);color:#fff}
+button.sec{background:var(--paper);color:var(--ink);border:2px solid var(--pink)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#now{color:var(--mute);font-size:15px}
+.herofr{display:flex;justify-content:center}
+.herofr .fr{width:min(100%,300px)}
+/* frame */
+.fr{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--cream);box-shadow:0 10px 30px rgba(60,20,30,.18);container-type:inline-size;color:#1d1a1a;cursor:pointer}
+.fr video{display:block}
+.fr>video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .grid{position:absolute;inset:0;background-color:var(--cream);background-image:linear-gradient(rgba(0,0,0,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.045) 1px,transparent 1px);background-size:6cqw 6cqw}
-.lbl{position:absolute;left:7cqw;bottom:24cqw;font:800 6.4cqw/1.1 Poppins,sans-serif;color:#fff;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.45);max-width:70cqw}
+.lbl{position:absolute;left:7cqw;bottom:22cqw;font:800 6.6cqw/1.1 Poppins,sans-serif;color:#fff;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.5);max-width:56cqw}
 .lbl:after{content:"";display:block;width:16cqw;height:1.4cqw;background:var(--pink);border-radius:2cqw;margin-top:2cqw}
-.pill{position:absolute;left:5cqw;top:6cqw;background:#fff;color:var(--pink);font:800 4cqw/1 Poppins,sans-serif;padding:2.4cqw 3.6cqw;border-radius:99cqw;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.pill{position:absolute;left:5cqw;top:6cqw;background:#fff;color:var(--pink);font:800 4cqw/1.1 Poppins,sans-serif;padding:2.4cqw 3.6cqw;border-radius:99cqw;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.12);max-width:70cqw}
 .phone{position:absolute;border:2.2cqw solid #111;border-radius:9cqw;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,.3)}
-.phone img{display:block;width:100%}
-.phone.big{left:16cqw;top:17cqw;width:68cqw}
-.phone.pip{right:5cqw;top:12cqw;width:36cqw;border-width:1.4cqw;border-radius:6cqw;transform:rotate(4deg)}
-.ring{position:absolute;border:1.3cqw solid var(--pink);border-radius:4cqw;box-shadow:0 0 0 2cqw rgba(229,24,127,.18)}
-.face{position:absolute;right:5cqw;bottom:5cqw;width:28cqw;aspect-ratio:3/4;border:1.4cqw solid #fff;border-radius:4cqw;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-.face img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:scale(1.8);transform-origin:50% 8%}
-.ct{position:absolute;inset:14cqw 7cqw auto;text-align:center}
-.ct h3{font:800 9cqw/1.05 Poppins,sans-serif;margin:0;color:var(--pink);text-transform:uppercase}
+.phone video{width:100%;aspect-ratio:1180/2556;object-fit:cover}
+.phone.big{left:16cqw;top:17cqw;width:66cqw}
+.phone.pip{right:4cqw;bottom:16cqw;width:31cqw;border-width:1.4cqw;border-radius:6cqw;transform:rotate(4deg)}
+.face{position:absolute;right:5cqw;bottom:5cqw;width:28cqw;aspect-ratio:3/4;border:1.4cqw solid #fff;border-radius:4cqw;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.25);background:#ddd}
+.face video{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:scale(1.45);transform-origin:50% 12%}
+.ct{position:absolute;inset:16cqw 7cqw auto;text-align:center}
+.ct h3{font:800 8.6cqw/1.05 Poppins,sans-serif;margin:0;color:var(--pink);text-transform:uppercase}
 .ct p{font:700 5cqw/1.2 Poppins,sans-serif;margin:3cqw 0 0;text-transform:uppercase}
-.ct .ser{font:italic 400 6.4cqw/1.25 "Libre Caslon Text",serif;text-transform:none;color:#333}
+.ct .ser{font:italic 400 6.2cqw/1.25 "Libre Caslon Text",serif;text-transform:none;color:#333}
 .dots{display:flex;gap:2cqw;justify-content:center;margin:4cqw 0}
-.dots span{width:7cqw;height:7cqw;border-radius:50%;border:.8cqw solid var(--pink);font:700 3.6cqw/6cqw Poppins;color:var(--pink)}
+.dots span{width:7cqw;height:7cqw;border-radius:50%;border:.8cqw solid var(--pink);font:700 3.6cqw/5.6cqw Poppins;color:var(--pink)}
 .dots span.on{background:var(--pink);color:#fff}
-.steps{display:grid;gap:3.4cqw;margin-top:6cqw;text-align:left}
-.steps div{background:#fff;border-radius:4cqw;padding:3.4cqw 4cqw;font:700 4.4cqw/1.2 Poppins,sans-serif;display:flex;gap:3cqw;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.steps em{flex:none;width:8cqw;height:8cqw;border-radius:50%;background:var(--pink);color:#fff;font-style:normal;display:grid;place-items:center}
-.pop{position:absolute;left:7cqw;top:30cqw;background:#fff;border-radius:5cqw;padding:3.4cqw 5cqw;font:800 7cqw/1 Poppins,sans-serif;color:var(--pink);box-shadow:0 6px 18px rgba(0,0,0,.18);transform:rotate(-3deg)}
-.pop small{display:block;font:600 3.4cqw/1.3 Inter;color:#555;margin-top:1.4cqw}
-.blur{position:absolute;backdrop-filter:blur(2.4cqw);-webkit-backdrop-filter:blur(2.4cqw);background:rgba(255,255,255,.08);border-radius:1.6cqw}
-.tag{position:absolute;right:4cqw;top:4cqw;background:rgba(0,0,0,.55);color:#fff;font:600 3.4cqw Inter;padding:1cqw 2.4cqw;border-radius:2cqw}
+.steps{display:grid;gap:3.2cqw;margin-top:5cqw;text-align:left}
+.steps div{background:#fff;border-radius:4cqw;padding:3.2cqw 4cqw;font:700 4.3cqw/1.2 Poppins,sans-serif;display:flex;gap:3cqw;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.steps em{flex:none;width:8cqw;height:8cqw;border-radius:50%;background:var(--pink);color:#fff;font-style:normal;display:grid;place-items:center;font-size:3.6cqw}
+.play{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .2s}
+.play i{width:18cqw;height:18cqw;border-radius:50%;background:rgba(229,24,127,.92);display:grid;place-items:center;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+.play i:after{content:"";border-left:6cqw solid #fff;border-top:3.6cqw solid transparent;border-bottom:3.6cqw solid transparent;margin-left:1.4cqw}
+.fr.on .play{opacity:0}
+.bar{position:absolute;left:0;bottom:0;height:1.2cqw;background:var(--pink);width:0}
 /* timeline */
 .tl{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:6px 0 8px;background:var(--paper)}
-.tl a{display:block;height:100%;border-right:2px solid var(--bg);text-decoration:none}
+.tl a{display:block;height:100%;border-right:2px solid var(--bg)}
 .tl a:hover,.tl a:focus-visible{filter:brightness(1.15);outline:none}
 .leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute)}
 .leg span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
 /* scenes */
-.act{font:800 15px Poppins,sans-serif;color:var(--pink);text-transform:uppercase;margin:34px 0 10px;letter-spacing:.02em}
-.sc{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:clamp(16px,3vw,32px);background:var(--paper);border-radius:20px;padding:clamp(14px,2.4vw,24px);margin-bottom:16px;scroll-margin-top:20px}
-.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;margin-bottom:6px}
-.meta .n{font:800 22px Poppins,sans-serif}
+.act{font:800 15px Poppins,sans-serif;color:var(--pink);text-transform:uppercase;margin:30px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.sc{background:var(--paper);border-radius:20px;padding:14px;scroll-margin-top:16px;display:flex;flex-direction:column;gap:10px}
+.sc.cur{outline:3px solid var(--pink)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.meta .n{font:800 18px Poppins,sans-serif}
 .meta .t{font:600 14px Inter;color:var(--mute)}
-.meta .k{font:700 13px Poppins;background:var(--c);color:#fff;border-radius:99px;padding:2px 10px}
-.sc h3{font:700 20px/1.2 Poppins,sans-serif;margin:0 0 10px}
-.say{font:italic 17px/1.45 "Libre Caslon Text",serif;border-left:3px solid var(--pink);padding-left:14px;margin:0 0 12px}
-.sc dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 12px;margin:0;font-size:15px}
-.sc dt{color:var(--mute);font-weight:600}
-.sc dd{margin:0}
-.ask{background:var(--pink);color:#fff}
-.ask h2{color:#fff}
-.ask ol{margin:0;padding-left:1.3em;max-width:80ch;font-size:17px}
-.ask li{margin-bottom:10px}
-.ask b{font-weight:700}
-.cut{columns:2 260px;font-size:15px;padding-left:1.2em}
-@media(max-width:640px){.hero{grid-template-columns:1fr}.sc{grid-template-columns:minmax(0,1fr)}.sc .fr{max-width:260px;margin:0 auto}}
+.sc h3{font:700 17px/1.25 Poppins,sans-serif;margin:0}
+.sc p{margin:0;font-size:15px}
+.sc .src{font-size:13px;color:var(--mute)}
+dl.rules{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:8px 16px;max-width:900px;margin:0}
+.ok{background:var(--pink);color:#fff}
+.ok h2{color:#fff}
+.ok ul{margin:0 0 14px;padding-left:1.2em;font-size:17px;max-width:80ch}
+.ok li{margin-bottom:8px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}dl.rules{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.play{transition:none}}
 </style>
 </head>
 <body>
 <section class="band">
  <div class="wrap hero">
   <div>
-   <h1>Storyboard: from Dangote shares to Leones in your Orange Money</h1>
-   <p class="lede">A tight, just-over-2-minute vertical tutorial cut from your 13 raw clips, styled like your reference video: cream cards, pink labels, phone screens that pop in with pink highlight rings, and a small face bubble so the viewer never loses you. Nothing is rendered yet. Review each scene below and tell me what to change.</p>
-   <div class="flow"><b>NectarFi: sell 29.5 DANGREF</b><i>→</i><b>$10 USDT on Solana</b><i>→</i><b>Binance P2P</b><i>→</i><b>Le 254 to Orange Money</b></div>
+   <h1>Storyboard v2: from Dangote shares to Leones</h1>
+   <p class="lede">Every scene now plays your own cut footage, reframed chest-up like the reference (head and shoulders, no chair). Tap any frame to play it with sound, or play the whole edit in order. The labels, cards and phone frames are a mock-up of the final motion graphics.</p>
    <ul class="facts">
-    <li><small>Length</small><strong>about 2:12</strong></li>
-    <li><small>Format</small><strong>9:16, 1080×1920</strong></li>
-    <li><small>Scenes</small><strong id="nsc">18</strong></li>
-    <li><small>Raw used</small><strong>10 of 13 clips</strong></li>
+    <li><small>Length</small><strong id="len">4:15</strong></li>
+    <li><small>Format</small><strong>TikTok 9:16</strong></li>
+    <li><small>Scenes</small><strong id="nsc">26</strong></li>
+    <li><small>Music, subtitles, end card</small><strong>None</strong></li>
    </ul>
+   <div class="ctl"><button id="all" type="button">Play the whole edit</button><button id="stop" class="sec" type="button">Stop</button><span id="now"></span></div>
   </div>
   <div class="herofr" id="hero"></div>
  </div>
@@ -102,7 +104,7 @@ h2{font:700 26px/1.15 Poppins,sans-serif;margin:0 0 12px}
 
 <section class="band" style="padding-top:0">
  <div class="wrap">
-  <h2>How the 2 minutes are spent</h2>
+  <h2>Where the time goes</h2>
   <div class="tl" id="tl"></div>
   <div class="leg" id="leg"></div>
  </div>
@@ -114,119 +116,88 @@ h2{font:700 26px/1.15 Poppins,sans-serif;margin:0 0 12px}
 
 <section class="band" style="padding-top:0">
  <div class="wrap">
-  <h2>Style rules taken from the reference</h2>
-  <dl style="display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 16px;max-width:900px">
-   <dt><b>Pace</b></dt><dd>A new visual every 2–3 seconds (the reference averages one cut per 2.7 s). Dead air and repeated takes are cut out.</dd>
-   <dt><b>Labels</b></dt><dd>Two or three key words in white bold capitals, lower left, with a short pink underline. Never over your face or mouth.</dd>
-   <dt><b>Cards</b></dt><dd>Cream grid paper, pink headline, black subline, numbered step dots (1 2 3), your face in a white-bordered bubble bottom right.</dd>
-   <dt><b>Phone screens</b></dt><dd>Shown inside a phone frame. Pink rings circle what to tap, with a white pill tag top left (“TAP SELL”).</dd>
-   <dt><b>Motion</b></dt><dd>Pop-ins with a slight bounce, whoosh between cards, soft click on each tap ring. Gentle zoom-ins on your best lines.</dd>
-   <dt><b>Fonts</b></dt><dd>Poppins ExtraBold for labels and headings, Libre Caslon italic for the soft “script” lines.</dd>
-   <dt><b>Privacy</b></dt><dd>Phone numbers, the buyer’s name, account names and wallet address are blurred on every screen.</dd>
+  <h2>What changed from v1</h2>
+  <dl class="rules">
+   <dt><b>Framing</b></dt><dd>Your shots are cropped to chest-up from the 4K original, so they stay sharp. The crop follows your face, so it stays centred when you lean in.</dd>
+   <dt><b>Pauses</b></dt><dd>Silences between sentences are cut automatically (4:38 of raw talk became 4:15).</dd>
+   <dt><b>No music</b></dt><dd>Your voice runs the whole way. Title cards play over your voice instead of sitting in silence.</dd>
+   <dt><b>No end card</b></dt><dd>The video ends on your recap line: “converted my Dangote shares to Leones at a good price”.</dd>
+   <dt><b>Real screens</b></dt><dd>Each phone frame plays the screen recording from the same moment you are talking about, matched by the phone’s clock.</dd>
   </dl>
-  <h2 style="margin-top:28px">Left out of the edit</h2>
-  <ul class="cut">
-   <li>raw_06: first intro take (re-done more clearly in raw_12)</li>
-   <li>raw_07 and most of raw_05: searching the home screen, Face ID prompts</li>
-   <li>raw_01: 3-second accidental clip</li>
-   <li>Long waits for the buyer (about 40 s), sped up into one 3-second “waiting” beat</li>
-   <li>Pauses, false starts and “so… so…” filler throughout</li>
-  </ul>
+  <h2 style="margin-top:26px">In the final render, not in this preview</h2>
+  <dl class="rules">
+   <dt><b>Pop-in motion</b></dt><dd>Labels, pills and phones bounce in. Pink rings appear on each tap.</dd>
+   <dt><b>Privacy blur</b></dt><dd>Your phone number, the buyer’s name and wallet addresses are blurred wherever they show.</dd>
+   <dt><b>Smooth tracking</b></dt><dd>The crop moves gently with you, rather than once per scene.</dd>
+   <dt><b>Full quality</b></dt><dd>1080×1920, 30 fps, with your audio cleaned and levelled.</dd>
+  </dl>
  </div>
 </section>
 
-<section class="band ask">
+<section class="band ok">
  <div class="wrap">
-  <h2>Before I render, I need 4 answers from you</h2>
-  <ol>
-   <li><b>Format.</b> Your reference is landscape (16:9), but all your camera clips are filmed upright. I plan vertical 9:16 for TikTok, Reels and Shorts. Landscape would cut off your head and hands. OK?</li>
-   <li><b>Subtitles.</b> The reference uses only key-word labels, not full subtitles. You speak a mix of Krio and English, which auto-subtitles get wrong. Keep labels only, or should I add full English subtitles that I write by hand?</li>
-   <li><b>Music.</b> I can’t download music from most sites here. I can make a light, original background beat, or you can upload a track you have the rights to into the Drive folder.</li>
-   <li><b>Ending.</b> Should the last card point viewers somewhere (your page, a link, “follow for part 2”)? Tell me the exact words.</li>
-  </ol>
-  <p style="margin:18px 0 0;font-size:17px">Reply with your answers and any scene changes, such as “Scene 7: move the label up” or “Scene 12: use a different screen”. I’ll update this storyboard and only render once you approve.</p>
+  <h2>One choice left: the length</h2>
+  <ul>
+   <li><b>Keep 4:15.</b> Every step is explained in full, like your reference (6:40).</li>
+   <li><b>Tighten to about 2:45.</b> I trim the longer scenes (12, 18, 20, 21, 22) to their key sentences. This suits TikTok viewers who scroll fast.</li>
+  </ul>
+  <p style="margin:0;font-size:17px">Tell me which, plus any scene changes (for example “Scene 10: shorter” or “Scene 4: move the phone lower”). Once you approve, I render the final video.</p>
  </div>
 </section>
 
+<script src="scenes.js"></script>
 <script>
 {
+const S=window.SCENES||[];
 const C={hook:'#e5187f',why:'#b04a7c',s1:'#d97a00',s2:'#2b7bb9',s3:'#2f8f5b',end:'#6a4c93'};
 const A={hook:'Hook',why:'Set-up',s1:'Step 1: sell shares',s2:'Step 2: send to Binance',s3:'Step 3: sell for Leones',end:'Wrap-up'};
-const F=n=>`f/${n}.jpg`;
-const face=n=>`<div class="face"><img src="${F(n)}" alt=""></div>`;
-const S=[
-{a:'hook',t:'0:00',d:3,title:'Flash the result first',k:'screen',scr:'s_receipt',pill:'Le 255 received',ring:[3,41.5,94,6],blur:[[46,63.5,50,3.6],[46,73.6,50,3.6]],face:'c_hook',
- say:'(music hit, no voice)',vis:'Orange Money receipt slams in with a pink ring around the 255 Le amount. Text pops on top: “$10 of Dangote shares → my Orange Money”.',src:'raw_08 at 3:05 (screen)'},
-{a:'hook',t:'0:03',d:6,title:'Your best line',k:'cam',img:'c_hook',lbl:'Dangote shares → Leones',pop:['$10','29.5 shares'],
- say:'“Now watch me convert some of my Dangote investment to digital dollars, to Leones.”',vis:'Slow push-in on you. Label lower left. Small white pop-up with “$10 · 29.5 shares” top left, clear of your face.',src:'raw_12 0:09.6–0:16.2'},
-{a:'why',t:'0:09',d:7,title:'Why you are selling',k:'cam',img:'c_why',lbl:'Need cash fast',
- say:'“I don’t think the investment will give me the return I want, and I need to raise some money.”',vis:'Label “Need cash fast”. One jump cut to remove the pause.',src:'raw_12 0:02.1–0:09.2'},
-{a:'why',t:'0:16',d:4,title:'The 3-step roadmap',k:'card',face:'c_why',
- html:`<div class="ct"><p class="ser">here’s the whole route</p><div class="steps"><div><em>1</em>Sell shares on NectarFi</div><div><em>2</em>Send USDT to Binance</div><div><em>3</em>Sell P2P to Orange Money</div></div></div>`,
- say:'(your voice continues under the card)',vis:'Cream card, three steps pop in one by one with a soft click each.',src:'Motion graphic'},
-{a:'s1',t:'0:20',d:2,title:'Step 1 title',k:'card',face:'c_invest',
- html:`<div class="ct" style="top:30cqw"><h3>Step 1</h3><div class="dots"><span class="on">1</span><span>2</span><span>3</span></div><p>Sell your shares</p></div>`,
- say:'(whoosh)',vis:'Step card with numbered dots, like “STEP 3 / A GOOGLE DRIVE” in the reference.',src:'Motion graphic'},
-{a:'s1',t:'0:22',d:8,title:'Open your investments',k:'cam',img:'c_invest',lbl:'Investments → stocks',pip:'s_portfolio',
- say:'“I go to my investments, I come to stocks, and then I see my Dangote position. Right now it’s at $10.”',vis:'Your portfolio screen pops in as a tilted phone on the right ($10.49, DANGREF).',src:'raw_12 0:29.4–0:43.2 + raw_04 0:17'},
-{a:'s1',t:'0:30',d:4,title:'Dangote Refinery stock',k:'screen',scr:'s_dangref',pill:'Tap DANGREF',ring:[4,25,92,10],face:'c_invest',
- say:'(continues)',vis:'Full phone on cream. Ring around “Dangote Petroleum Refinery · $0.36”. Small note: “29.5 shares”.',src:'raw_04 0:31'},
-{a:'s1',t:'0:34',d:4,title:'Sell everything',k:'screen',scr:'s_sell',pill:'Sell all 29.5',ring:[4,28,92,10],face:'c_sellall',
- say:'“So I’ll just sell everything, for now.”',vis:'Ring on “29.5 DANGREF”, then the Sell button.',src:'raw_12 0:55.3–0:57.4 + raw_04 0:37'},
-{a:'s1',t:'0:38',d:4,title:'Sold: $10.07',k:'screen',scr:'s_success',pill:'Done',ring:[10,52,80,12],face:'c_sellall',
- say:'(success chime)',vis:'Ring around “$10.07 · You sold 29.5 DANGREF”. Confetti-style pink sparkle.',src:'raw_04 0:51'},
-{a:'s1',t:'0:42',d:9,title:'Now it’s digital dollars',k:'cam',img:'c_digital',lbl:'Now: digital dollars',
- say:'“So now I’ve converted the Dangote shares to digital dollars. Next, I need to convert them to Leones.”',vis:'Label in pink underline. Cut out the repeated “I need for ensure”.',src:'raw_10 0:01.0–0:20.6 (trimmed)'},
-{a:'s2',t:'0:51',d:5,title:'Bring in Binance',k:'cam',img:'c_binance',lbl:'Another app: Binance',pip:'s_bnbal',
- say:'“I use another application called Binance. But first I need to move this $10.”',vis:'Binance wallet screen pops in on the right.',src:'raw_10 0:23.9–0:28.7'},
-{a:'s2',t:'0:56',d:2,title:'Step 2 title',k:'card',face:'c_open',
- html:`<div class="ct" style="top:30cqw"><h3>Step 2</h3><div class="dots"><span class="on">1</span><span class="on">2</span><span>3</span></div><p>Send USDT to Binance</p></div>`,
- say:'(whoosh)',vis:'Step card.',src:'Motion graphic'},
-{a:'s2',t:'0:58',d:8,title:'Deposit USDT on Solana',k:'screen',scr:'s_net',pill:'Same network!',ring:[3,52,94,7],face:'c_network',
- say:'“Choose assets, choose USDT, then choose the network. Choose Solana.”',vis:'Choose Network list, ring on SOL. Warning pop: “Both apps must use the same network or the money is lost.”',src:'raw_09 0:14.8–0:39.8 (trimmed) + raw_03 0:24–0:33'},
-{a:'s2',t:'1:06',d:4,title:'Copy your address',k:'screen',scr:'s_qr',pill:'Copy the address',ring:[8,52,84,9],blur:[[14,53,72,6]],face:'c_network',
- say:'“Then I just copy this.”',vis:'QR screen, ring on “Copied to clipboard”. Wallet address blurred.',src:'raw_09 0:43.1–0:45.6 + raw_03 0:46'},
-{a:'s2',t:'1:10',d:7,title:'Paste it in NectarFi',k:'cam',img:'c_paste',lbl:'Transfer crypto',pip:'s_sendfill',
- say:'“I go to transfer crypto. It chooses Solana automatically, I choose USDT and paste the address.”',vis:'Send Crypto screen (Solana · USDT) pops in on the right.',src:'raw_11 0:05.1–0:13.4 + raw_02 0:17'},
-{a:'s2',t:'1:17',d:5,title:'Pay $11, they get $10',k:'screen',scr:'s_confirm',pill:'$1 fee',ring:[4,62,92,18],face:'c_verify',
- say:'“I select the $10 and press next. Press and hold. It will do the verification.”',vis:'Confirm screen, ring on the summary: you pay $11.00, receiver gets $10.00, $1 platform fee.',src:'raw_11 0:13.9–0:32.7 (trimmed) + raw_02 0:29'},
-{a:'s3',t:'1:22',d:2,title:'Step 3 title',k:'card',face:'c_p2p',
- html:`<div class="ct" style="top:30cqw"><h3>Step 3</h3><div class="dots"><span class="on">1</span><span class="on">2</span><span class="on">3</span></div><p>Sell for Leones (P2P)</p></div>`,
- say:'(whoosh)',vis:'Step card.',src:'Motion graphic'},
-{a:'s3',t:'1:24',d:9,title:'What P2P means',k:'card',face:'c_p2p',
- html:`<div class="ct"><h3 style="font-size:7.4cqw">P2P</h3><p class="ser">you sell straight to another person</p><div class="steps"><div><em>$</em>You: 10 USDT</div><div><em>Le</em>Buyer: Le 254 by Orange Money</div><div><em>✓</em>Binance holds the USDT until you confirm</div></div></div>`,
- say:'“Choose P2P, meaning you sell to another peer, like another person.”',vis:'Explainer card. Your face bubble stays bottom right.',src:'raw_13 0:14.8–0:36.7 (trimmed)'},
-{a:'s3',t:'1:33',d:8,title:'Pick a buyer, enter $10',k:'screen',scr:'s_sell10',pill:'Sell 10 USDT',ring:[4,26,92,10],blur:[[60,35.5,37,3.5]],face:'c_orange',
- say:'“I enter the amount. 10 dollars. Once I select Orange Money, they pay the money directly to my Orange Money account.”',vis:'Ring on 10 USDT, then on “You receive 254.66 SLE · Orange Money Sierra Leone”. Your number blurred.',src:'raw_13 0:50.0–1:10.0 (trimmed) + raw_08 1:28'},
-{a:'s3',t:'1:41',d:3,title:'Waiting for the buyer',k:'screen',scr:'s_pending',pill:'Waiting…',ring:[10,30,80,12],blur:[[52,57,44,6]],face:'c_wait',
- say:'“So now we wait.”',vis:'Fast-forward effect with a ticking timer pop (like “Claude is working 02:13” in the reference). 40 s of waiting becomes 3 s.',src:'raw_13 1:54–2:02 + raw_08 2:06 (sped up)'},
-{a:'s3',t:'1:44',d:14,title:'Safety tip: check before you release',k:'cam',img:'c_check',lbl:'Check Orange Money first',pip:'s_release',
- say:'“Once the buyer marks it paid, don’t just trust them. Check your Orange Money message and your balance first.”',vis:'Release screen pops in. Big pink warning card for 2 s: “Never release until the money is in your account.”',src:'raw_13 2:20–2:58 (trimmed) + raw_08 2:36'},
-{a:'s3',t:'1:58',d:5,title:'Money received',k:'screen',scr:'s_receipt',pill:'Cash in: Le 255',ring:[3,41.5,94,6],blur:[[46,63.5,50,3.6],[46,73.6,50,3.6]],face:'c_done',
- say:'“I go to my Orange Money app, last transactions. I received the money.”',vis:'Receipt with ring on “Cash in · 255 Le · Success”. Phone numbers blurred.',src:'raw_13 3:16–3:45 (trimmed) + raw_08 3:05'},
-{a:'end',t:'2:03',d:6,title:'The full journey',k:'card',face:'c_done',
- html:`<div class="ct"><p class="ser">what just happened</p><div class="steps"><div><em>1</em>29.5 Dangote shares</div><div><em>2</em>$10.07 USDT</div><div><em>3</em>Le 254.66 in Orange Money</div></div></div>`,
- say:'“So I’ve converted my Dangote shares to Leones at a good price.”',vis:'Recap card, each line pops in as you speak.',src:'raw_13 3:39–3:47'},
-{a:'end',t:'2:09',d:3,title:'Close',k:'cam',img:'c_done',lbl:'Follow for more',
- say:'(end line — tell me what you want here)',vis:'Freeze-frame zoom, pink subscribe pill pops in.',src:'raw_13 3:49–3:53'}
-];
-const tot=S.reduce((s,x)=>s+x.d,0);
-const frame=x=>{
- const bl=(x.blur||[]).map(([l,t,w,h])=>`<div class="blur" style="left:${16+l*.68}cqw;top:${17+t*.68*16/9*.83}cqw;width:${w*.68}cqw;height:${h*1.1}cqw"></div>`).join('');
- if(x.k==='cam')return `<div class="fr"><img class="bg" src="${F(x.img)}" alt="">${x.pip?`<div class="phone pip"><img src="${F(x.pip)}" alt=""></div>`:''}${x.pop?`<div class="pop">${x.pop[0]}<small>${x.pop[1]}</small></div>`:''}<div class="lbl">${x.lbl}</div></div>`;
- if(x.k==='screen'){const [l,t,w,h]=x.ring;return `<div class="fr"><div class="grid"></div><div class="phone big"><img src="${F(x.scr)}" alt=""><div class="ring" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%"></div>${(x.blur||[]).map(([l,t,w,h])=>`<div class="blur" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%"></div>`).join('')}</div><div class="pill">${x.pill}</div>${face(x.face)}</div>`;}
- return `<div class="fr"><div class="grid"></div>${x.html}${face(x.face)}</div>`;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0');
+let t0=0;S.forEach(x=>{x.t=t0;t0+=x.d});
+const cam=(x,cls)=>`<video class="${cls}" data-r="cam" src="${x.cv}" poster="${x.cv.replace('.mp4','.jpg')}" preload="metadata" playsinline></video>`;
+const scr=x=>x.sv?`<video data-r="scr" src="${x.sv}" poster="${x.sv.replace('.mp4','.jpg')}" preload="metadata" muted playsinline></video>`:'';
+const card=x=>{
+ if(x.card==='step')return `<div class="ct" style="top:30cqw"><h3>Step ${x.n}</h3><div class="dots">${[1,2,3].map(n=>`<span class="${n<=x.n?'on':''}">${n}</span>`).join('')}</div><p>${esc(x.h)}</p><p class="ser">${esc(x.sub)}</p></div>`;
+ if(x.card==='p2p')return `<div class="ct"><h3>P2P</h3><p class="ser">you sell straight to another person</p><div class="steps"><div><em>$</em>You: 10 USDT</div><div><em>Le</em>Buyer: Le 254 by Orange Money</div><div><em>✓</em>Binance holds the USDT until you confirm</div></div></div>`;
+ return `<div class="ct"><p class="ser">what just happened</p><div class="steps"><div><em>1</em>29.5 Dangote shares</div><div><em>2</em>$10.07 in USDT</div><div><em>3</em>Le 254.66 in Orange Money</div></div></div>`;
 };
-let last='';
-document.getElementById('scenes').innerHTML=S.map((x,i)=>{
- const head=x.a!==last?`<div class="act" id="${x.a}">${A[x.a]}</div>`:'';last=x.a;
- return head+`<article class="sc" id="scene-${i+1}" style="--c:${C[x.a]}">${frame(x)}<div><div class="meta"><span class="n">Scene ${i+1}</span><span class="t">${x.t} · ${x.d}s</span><span class="k">${A[x.a]}</span></div><h3>${x.title}</h3><p class="say">${x.say}</p><dl><dt>On screen</dt><dd>${x.vis}</dd><dt>From</dt><dd>${x.src}</dd></dl></div></article>`;
-}).join('');
+const frame=x=>{
+ let in_='';
+ if(x.k==='cam')in_=cam(x,'bg')+(x.sv?`<div class="phone pip">${scr(x)}</div>`:'')+`<div class="lbl">${esc(x.lbl)}</div>`;
+ else if(x.k==='screen')in_=`<div class="grid"></div><div class="phone big">${scr(x)}</div><div class="pill">${esc(x.pill)}</div><div class="face">${cam(x,'')}</div>`;
+ else in_=`<div class="grid"></div>${card(x)}<div class="face">${cam(x,'')}</div>`;
+ return `<div class="fr" data-i="${x.i}" role="button" tabindex="0" aria-label="Play scene ${x.i}">${in_}<div class="play"><i></i></div><div class="bar"></div></div>`;
+};
+let last='',html='';
+S.forEach(x=>{
+ if(x.act!==last){if(last)html+='</div>';html+=`<div class="act">${A[x.act]}</div><div class="cards">`;last=x.act}
+ html+=`<article class="sc" id="scene-${x.i}" style="--c:${C[x.act]}">${frame(x)}<div class="meta"><span class="n">Scene ${x.i}</span><span class="t">${fmt(x.t)} · ${x.d.toFixed(1)}s</span></div><h3>${esc(x.title)}</h3>${x.note?`<p>${esc(x.note)}</p>`:''}<p class="src">raw_${esc(x.cam)} ${x.a}–${x.b}s${x.ssrc?' · screen '+esc(x.ssrc):''}</p></article>`;
+});
+document.getElementById('scenes').innerHTML=html+'</div>';
 document.getElementById('nsc').textContent=S.length;
-document.getElementById('tl').innerHTML=S.map((x,i)=>`<a href="#scene-${i+1}" title="Scene ${i+1}: ${x.title}" style="width:${x.d/tot*100}%;background:${C[x.a]}"></a>`).join('');
-document.getElementById('leg').innerHTML=Object.keys(A).map(k=>`<span style="--c:${C[k]}">${A[k]} · ${S.filter(x=>x.a===k).reduce((s,x)=>s+x.d,0)}s</span>`).join('');
-document.getElementById('hero').innerHTML=frame(S[1])+frame(S[12]);
-const m=Math.floor(tot/60),s=String(tot%60).padStart(2,'0');document.querySelector('.facts strong').textContent='about '+m+':'+s;
+document.getElementById('len').textContent=fmt(t0);
+document.getElementById('tl').innerHTML=S.map(x=>`<a href="#scene-${x.i}" title="Scene ${x.i}: ${esc(x.title)}" style="width:${x.d/t0*100}%;background:${C[x.act]}"></a>`).join('');
+document.getElementById('leg').innerHTML=Object.keys(A).map(k=>`<span style="--c:${C[k]}">${A[k]} · ${fmt(S.filter(x=>x.act===k).reduce((s,x)=>s+x.d,0))}</span>`).join('');
+const hx=S.find(x=>x.i===4)||S[0];
+document.getElementById('hero').innerHTML=frame(hx);
+
+let cur=null,auto=false;
+const now=document.getElementById('now');
+const vids=f=>[...f.querySelectorAll('video')];
+function stop(){if(!cur)return;vids(cur).forEach(v=>{v.pause()});cur.classList.remove('on');cur.closest('.sc')?.classList.remove('cur');cur=null}
+function play(f){
+ stop();cur=f;f.classList.add('on');f.closest('.sc')?.classList.add('cur');
+ const vs=vids(f),m=vs.find(v=>v.dataset.r==='cam'),bar=f.querySelector('.bar');
+ vs.forEach(v=>{v.currentTime=0});
+ m.ontimeupdate=()=>{bar.style.width=(m.currentTime/m.duration*100||0)+'%';vs.forEach(v=>{if(v!==m&&Math.abs(v.currentTime-m.currentTime)>.25)v.currentTime=m.currentTime})};
+ m.onended=()=>{const i=+f.dataset.i;stop();bar.style.width='0';if(auto&&i<S.length)go(i+1);else{auto=false;now.textContent=''}};
+ Promise.all(vs.map(v=>v.play())).catch(()=>{now.textContent='Tap a frame to play.'});
+}
+function go(i){const f=document.querySelector(`#scene-${i} .fr`);if(!f)return;f.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});now.textContent=`Playing scene ${i} of ${S.length}`;play(f)}
+document.addEventListener('click',e=>{const f=e.target.closest('.fr');if(!f)return;if(f===cur){stop();auto=false;now.textContent='';return}auto=false;now.textContent='';play(f)});
+document.addEventListener('keydown',e=>{const f=e.target.closest?.('.fr');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();f.click()}});
+document.getElementById('all').onclick=()=>{auto=true;go(1)};
+document.getElementById('stop').onclick=()=>{auto=false;stop();now.textContent=''};
 }
 </script>
 </body>
