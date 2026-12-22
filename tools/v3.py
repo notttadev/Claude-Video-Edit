@@ -1,6 +1,7 @@
 # Storyboard v3 previews: silent, ~80 s, idle screen time squeezed, gold palette (layout is in HTML).
 import json, subprocess, sys, os, statistics as st
 RAW, OUT, FACES, AN = sys.argv[1:5]
+RED = os.path.join(os.path.dirname(RAW), 'redacted')   # screen recordings with private details blurred
 os.makedirs(f'{OUT}/v', exist_ok=True)
 EXT = {'02': 'mp4', '03': 'MP4', '04': 'mp4', '08': 'MP4', '09': 'MOV', '10': 'MOV', '11': 'MOV', '12': 'MOV', '13': 'MOV'}
 F = json.load(open(FACES))
@@ -66,16 +67,16 @@ for i, s in enumerate(S, 1):
     m = dict(s, i=i); src = None
     if s['k'] == 'screen':
         segs, d, sp = plan(s['scr'][0], s['scr'][1], s['scr'][2], s['target'])
-        remap(f"{RAW}/raw_{s['scr'][0]}.{EXT[s['scr'][0]]}", segs, f'{OUT}/v/s{i:02d}_scr.mp4')
+        remap(f"{RED}/raw_{s['scr'][0]}.mp4", segs, f'{OUT}/v/s{i:02d}_scr.mp4')
         m['sv'] = f'v/s{i:02d}_scr.mp4'; m['speed'] = f'taps at {sp:.1f}×, {sum(1 for x in segs if x[2] > sp)} idle stretches squeezed'
         m['src_raw'] = sum(x[1] - x[0] for x in segs)
     elif s['k'] == 'wait':
         c, a, b = s['scr']; d = s['dur']
-        remap(f'{RAW}/raw_{c}.{EXT[c]}', [(a, b, (b - a) / d)], f'{OUT}/v/s{i:02d}_scr.mp4'); m['sv'] = f'v/s{i:02d}_scr.mp4'
+        remap(f'{RED}/raw_{c}.mp4', [(a, b, (b - a) / d)], f'{OUT}/v/s{i:02d}_scr.mp4'); m['sv'] = f'v/s{i:02d}_scr.mp4'
         m['speed'] = f'{(b-a)/d:.0f}× speed'; m['src_raw'] = b - a
     elif s['k'] == 'hold':
         c, a = s['scr']; d = s['dur']
-        run(['ffmpeg', '-y', '-ss', str(a), '-i', f'{RAW}/raw_{c}.{EXT[c]}', '-frames:v', '1', '-vf', 'scale=300:-2', '-q:v', '4', f'{OUT}/v/s{i:02d}_still.jpg'])
+        run(['ffmpeg', '-y', '-ss', str(a), '-i', f'{RED}/raw_{c}.mp4', '-frames:v', '1', '-vf', 'scale=300:-2', '-q:v', '4', f'{OUT}/v/s{i:02d}_still.jpg'])
         m['still'] = f'v/s{i:02d}_still.jpg'; m['src_raw'] = 0
     else:
         d = s['cam'][2]; m['src_raw'] = d
