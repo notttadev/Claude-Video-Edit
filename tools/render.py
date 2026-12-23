@@ -100,7 +100,7 @@ def cam_frames(cam, a, d, w, h, tight=1.0):
         if len(b) == W2*H2*3: last = np.frombuffer(b, np.uint8).reshape(H2, W2, 3); n += 1
         elif n < d*FPS*.9: raise SystemExit(f'camera clip {cam} at {a}: only {n} frames')
         z = 1.08 - .07*min(n/(d*FPS), 1) if tight == 1 else 1.08; ww, hh = w*z, h*z
-        yield cv2.warpAffine(last, np.float32([[W2/ww*w/W2, 0, -(W2-ww)/2/z], [0, 1/z, -(H2-hh)/2/z]]), (w, h), flags=cv2.INTER_LINEAR)
+        yield cv2.warpAffine(last, np.float32([[W2/ww*w/W2, 0, -(W2-ww)/2/z], [0, 1/z, -(H2-hh)/2/z]]), (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 def plan(clip, a, b, target, gap=.25):
     d = json.load(open(f'{AN}/mo_{clip}.{EXT[clip]}.json')); act = []
     for i, x in enumerate(d):
