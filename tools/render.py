@@ -155,7 +155,7 @@ def scene():
     if s['k'] == 'cam':
         c = cam_frames(*s['cam'], s['d'], W, H); lb = arr(label(s['lbl'])); rc = None
         if s.get('receipt'):
-            im, _ = next(screen_frames('08', [165.5], red('08'), 1320, 2868)); im = cv2.resize(im[440:1580], (430, int(430*1140/1320)), interpolation=cv2.INTER_AREA)
+            im, _ = next(screen_frames('08', [163.8], red('08'), 1320, 2868)); im = cv2.resize(im[440:1580], (430, int(430*1140/1320)), interpolation=cv2.INTER_AREA)
             k = 430/1320; y = int((1235-440)*k); cv2.rectangle(im, (8, y-22), (422, y+22), GOLD, 5, cv2.LINE_AA); rc = boxed(im, 10, 26, (255,255,255)); rc = arr(shadowed(Image.fromarray(cv2.copyMakeBorder(rc, 40, 40, 40, 40, cv2.BORDER_CONSTANT)), 18, 110)); M = cv2.getRotationMatrix2D((rc.shape[1]/2, rc.shape[0]/2), -3, 1); rc = cv2.warpAffine(rc, M, rc.shape[1::-1], flags=cv2.INTER_LINEAR)
         for i in range(int(s['d']*FPS)):
             t = i/FPS; f = next(c).copy(); sc, al = pop(t-.15); paste(f, lb, 70+lb.shape[1]/2-40, 1380, .92+.08*sc, al)

@@ -51,8 +51,17 @@ class Redactor:
             if os.path.exists(s):
                 fr = json.load(open(s))['frames']
                 self.scans.append(([f[0] for f in fr], [boxes(f[1]) for f in fr], [f[1] for f in fr]))
+        self.moving = []                      # moments when a screen holding private text slides, opens or scrolls
+        for T, B, I in self.scans:
+            for k in range(len(T)-1):
+                a, b = I[k], I[k+1]
+                if a == b or not (B[k] or B[k+1]): continue
+                a, b = [[x for x in v if x[1] > 180] for v in (a, b)]
+                same = sum(any(abs(x[0]-y[0]) < 14 and abs(x[1]-y[1]) < 14 for y in b) for x in a)
+                if same < .6*max(len(a), len(b)): self.moving.append((T[k]-.1, T[k+1]+.1))
     def at(self, t):
         import bisect
+        if any(a <= t <= b for a, b in self.moving): return [[0, 180, 9999, 9999, 'moving']]
         out = [b for a in self.scans for k in range(bisect.bisect_left(a[0], t - self.HOLD), bisect.bisect_right(a[0], t + self.HOLD)) for b in a[1][k]]
         return out + [[*m[2:], 'manual'] for m in MANUAL.get(self.clip, []) if m[0] <= t <= m[1]]
     def text(self, t):
