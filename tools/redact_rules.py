@@ -34,3 +34,36 @@ def boxes(items):
             if not (below or right): continue
             if k in NAME_LABELS or re.search(r'\d', u): out.append(b)
     return out
+
+# Areas text recognition can't cover (QR codes, dissolves, dense SMS), blurred by hand: clip -> (start s, end s, x0, y0, x1, y1)
+MANUAL = {
+    '08': [(169.2, 187.6, 0, 180, 1320, 2868)],              # Messages inbox, SMS thread, app switcher
+    '03': [(40.2, 60.0, 350, 690, 970, 1310),                # deposit QR code (holds the full wallet address)
+           (40.2, 60.0, 40, 1465, 1040, 1640)],              # wallet address, also behind the "Copied" pop-up
+}
+class Redactor:
+    """Blurs every private box on a full-size frame of a clip, using all available text scans."""
+    HOLD, PAD = 0.45, 14
+    def __init__(self, clip, scans):
+        import json
+        self.clip, self.scans = clip, []
+        for s in scans:
+            if os.path.exists(s):
+                fr = json.load(open(s))['frames']
+                self.scans.append(([f[0] for f in fr], [boxes(f[1]) for f in fr], [f[1] for f in fr]))
+    def at(self, t):
+        import bisect
+        out = [b for a in self.scans for k in range(bisect.bisect_left(a[0], t - self.HOLD), bisect.bisect_right(a[0], t + self.HOLD)) for b in a[1][k]]
+        return out + [[*m[2:], 'manual'] for m in MANUAL.get(self.clip, []) if m[0] <= t <= m[1]]
+    def text(self, t):
+        import bisect
+        a = self.scans[-1]; return a[2][max(bisect.bisect_right(a[0], t + 0.02) - 1, 0)]
+    def blur(self, img, t):
+        import cv2
+        H, W = img.shape[:2]
+        for x0, y0, x1, y1, _ in {tuple(b) for b in self.at(t)}:
+            x0, y0, x1, y1 = max(x0-self.PAD, 0), max(y0-self.PAD, 0), min(x1+self.PAD, W), min(y1+self.PAD, H)
+            if x1 - x0 < 4 or y1 - y0 < 4: continue
+            sm = cv2.resize(img[y0:y1, x0:x1], (max((x1-x0)//34, 1), max((y1-y0)//34, 1)), interpolation=cv2.INTER_AREA)
+            img[y0:y1, x0:x1] = cv2.resize(sm, (x1-x0, y1-y0), interpolation=cv2.INTER_CUBIC)
+        return img

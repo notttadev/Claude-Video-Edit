@@ -12,8 +12,8 @@ while True:
     buf = p.stdout.read(sw * sh * 3)
     if len(buf) < sw * sh * 3: break
     img = np.frombuffer(buf, np.uint8).reshape(sh, sw, 3)
-    small = img[::8, ::8].astype(np.int16)
-    if prev is not None and np.abs(small - prev).mean() < 0.8:
+    small = img[::6, ::6].astype(np.int16)
+    if prev is not None and (np.abs(small - prev).max(axis=2) > 25).sum() < 6:
         res.append([round(i / fps, 3), last]); i += 1; continue
     prev = small; n_ocr += 1
     r, _ = ocr(img); r = r or []
